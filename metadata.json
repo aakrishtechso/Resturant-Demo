@@ -1,0 +1,6 @@
+{
+  "name": "The Urban Kitchen",
+  "description": "A premium, editorial restaurant demo website showcasing warm hospitality, curated culinary storytelling, interactive menu filtering, gallery lightbox, and WhatsApp table enquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
